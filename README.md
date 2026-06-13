@@ -22,4 +22,3 @@ Here’s a quick comparison of popular tools:
 
 ---
 
-✨ With this table, readers can instantly compare tools and pick the right one for their use case.
