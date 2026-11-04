@@ -54,3 +54,8 @@ Thumbs.db
 .vscode/
 .idea/
 *.log
+
+# Interview guides and internal scripts
+MOODYS_INTERVIEW_PREP_GUIDE.md
+Moodys_Intelligent_PDF_Assistant_Master_Study_Guide.docx
+list_models.py
